@@ -1,0 +1,7 @@
+{
+  "name": "SEKAINO",
+  "description": "A comprehensive bookstore management system with dedicated dashboards for Super Admins, Sellers, and a storefront for Buyers. Built with React, Tailwind CSS, and Recharts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
